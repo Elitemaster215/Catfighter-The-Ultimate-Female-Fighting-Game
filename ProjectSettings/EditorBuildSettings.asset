@@ -9,8 +9,8 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: a3e43e17db602a14494f93eba38c9d24
   - enabled: 1
-    path: Assets/Scenes/Battleground.unity
-    guid: 73ab74c328edd5b4cb90b1413de4a0d4
+    path: Assets/Scenes/Stage1.unity
+    guid: 7eb67572f719c284f88a1d446d102c93
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

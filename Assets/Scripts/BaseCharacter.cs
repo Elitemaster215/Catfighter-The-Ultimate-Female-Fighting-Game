@@ -11,6 +11,14 @@ public abstract class BaseCharacter: MonoBehaviour, ICombatantEntity
     [SerializeField] protected float moveSpeed = 8f;
     [SerializeField] protected float attackCooldownDuration = 1.2f;
 
+    [Header("Blocking")]
+    [Tooltip("Fraction of damage removed from a blocked hit (1 = full block).")]
+    [SerializeField, Range(0f, 1f)] protected float blockDamageReduction = 0.85f;
+    [Tooltip("Fraction of knockback kept on a blocked hit.")]
+    [SerializeField, Range(0f, 1f)] protected float blockKnockbackScale = 0.25f;
+    [Tooltip("Attacks must come from inside this cone in front of the character to be blocked.")]
+    [SerializeField, Range(30f, 360f)] protected float blockAngle = 150f;
+
     [Header("Visual & Animation")]
     [SerializeField] protected Animator animator;
     [SerializeField] protected bool disableRootMotion = true;
@@ -24,6 +32,8 @@ public abstract class BaseCharacter: MonoBehaviour, ICombatantEntity
     protected int abilityTriggerHash;
     protected int ability2TriggerHash;
     protected int knockedOutTriggerHash; // Oct 27
+    protected int blockingHash;
+    private bool animatorHasBlocking;
 
     // Added for updating animation : OCT 20
     [SerializeField] protected float dampTime = 0.15f;
@@ -65,6 +75,8 @@ public abstract class BaseCharacter: MonoBehaviour, ICombatantEntity
             abilityTriggerHash = Animator.StringToHash("AbilityTrigger");
             ability2TriggerHash = Animator.StringToHash("Ability2Trigger");
             knockedOutTriggerHash = Animator.StringToHash("KnockedOut"); // Oct 27th
+            blockingHash = Animator.StringToHash("Blocking");
+            animatorHasBlocking = HasAnimatorParameter("Blocking", AnimatorControllerParameterType.Bool);
         }
 
         InitializeHitboxMap();
@@ -165,11 +177,15 @@ public abstract class BaseCharacter: MonoBehaviour, ICombatantEntity
 
     public virtual void TakeDamage(DamagePayload payload)
     {
-        currentHealth = Mathf.Max(currentHealth - payload.damageAmount, 0f);
+        bool blocked = IsBlocking && IsAttackBlocked(payload);
+        float damage = blocked ? payload.damageAmount * (1f - blockDamageReduction) : payload.damageAmount;
+        string blockTag = blocked ? " (BLOCKED)" : "";
+        currentHealth = Mathf.Max(currentHealth - damage, 0f);
+        if (blocked) BlockedHit?.Invoke(payload.damageAmount);
         string attackerName = payload.attacker != null ? payload.attacker.name : "Unknown Source";
 
         Debug.Log($"<color=#FF4500>[{gameObject.name}] HIT REGISTERED:</color> " +
-            $"Took {payload.damageAmount} HP from {attackerName}. " + $"Remaining HP: {currentHealth} / {maxHealth}");
+            $"Took {damage} HP from {attackerName}{blockTag}. " + $"Remaining HP: {currentHealth} / {maxHealth}");
 
         
         if (!IsAlive())
@@ -178,7 +194,7 @@ public abstract class BaseCharacter: MonoBehaviour, ICombatantEntity
                 OnDeath();
             }
         }
-        ApplyKnockback(payload.knockbackDirection, payload.knockbackForce);
+        ApplyKnockback(payload.knockbackDirection, blocked ? payload.knockbackForce * blockKnockbackScale : payload.knockbackForce);
         
     }
 
@@ -193,9 +209,54 @@ public abstract class BaseCharacter: MonoBehaviour, ICombatantEntity
 
     public bool IsAlive() => currentHealth > 0f;
 
+    // ---------------- Blocking ----------------
+    // Driven by AI (AIBrain) or by player input: call SetBlocking(true/false).
+
+    public bool IsBlocking { get; private set; }
+
+    /// <summary>Raised when a hit is blocked. Passes the damage the hit would have dealt unblocked.</summary>
+    public event System.Action<float> BlockedHit;
+
+    public virtual void SetBlocking(bool blocking)
+    {
+        if (blocking && !IsAlive()) return;
+        if (IsBlocking == blocking) return;
+        IsBlocking = blocking;
+
+        // Optional: add a bool parameter named "Blocking" to the Animator to drive a guard pose
+        if (animator != null && animatorHasBlocking)
+        {
+            animator.SetBool(blockingHash, blocking);
+        }
+    }
+
+    // A hit is blocked only if it comes from the front. The attacker's push direction is
+    // used (it points from the attacker toward this character), so no attacker type is needed.
+    protected virtual bool IsAttackBlocked(DamagePayload payload)
+    {
+        Vector3 pushDirection = payload.knockbackDirection;
+        pushDirection.y = 0f;
+        if (pushDirection.sqrMagnitude < 0.0001f) return true; // no direction info: treat as frontal
+
+        Vector3 toAttacker = -pushDirection.normalized;
+        return Vector3.Angle(transform.forward, toAttacker) <= blockAngle * 0.5f;
+    }
+
+    private bool HasAnimatorParameter(string parameterName, AnimatorControllerParameterType type)
+    {
+        if (animator == null || animator.runtimeAnimatorController == null) return false;
+
+        foreach (AnimatorControllerParameter p in animator.parameters)
+        {
+            if (p.name == parameterName && p.type == type) return true;
+        }
+        return false;
+    }
+
     protected virtual void OnDeath()
     {
         Debug.Log($"[{gameObject.name}] Has been defeated.");
+        SetBlocking(false);
     }
 
     // Updated the Damp Time : OCT 20
