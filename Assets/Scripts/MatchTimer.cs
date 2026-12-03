@@ -49,4 +49,3 @@ public class MatchTimer : MonoBehaviour
     public void StartTimer() => running = true;
     public void ResetTimer() { timeLeft = startTime; UpdateText(); }
 }
-}
