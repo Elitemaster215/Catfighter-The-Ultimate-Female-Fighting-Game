@@ -409,8 +409,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 705294279}
-  - component: {fileID: 705294278}
   - component: {fileID: 705294277}
+  - component: {fileID: 705294280}
   m_Layer: 0
   m_Name: Music
   m_TagString: Untagged
@@ -515,20 +515,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!114 &705294278
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 705294276}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5b04f7ba123d9674a82992df0672b8a7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Music
-  audioSource: {fileID: 705294277}
-  music: {fileID: 8300000, guid: 071c3acfd76548340bbe889c5e313973, type: 3}
 --- !u!4 &705294279
 Transform:
   m_ObjectHideFlags: 0
@@ -544,6 +530,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &705294280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705294276}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe883dcbbde86914badd29fdb21e9d80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  audioSource: {fileID: 705294277}
+  mainFightMusic: {fileID: 8300000, guid: 071c3acfd76548340bbe889c5e313973, type: 3}
 --- !u!1 &851629606 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5884432498598312325, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
@@ -775,11 +775,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2931978452906747559, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 0.000076293945
       objectReference: {fileID: 0}
     - target: {fileID: 2931978452906747559, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.000061035156
+      value: 0.000091552734
       objectReference: {fileID: 0}
     - target: {fileID: 2931978452906747559, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -804,7 +804,7 @@ PrefabInstance:
     - target: {fileID: 4796300200490615579, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1198287954}
+      objectReference: {fileID: 1198287956}
     - target: {fileID: 4796300200490615579, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: ChangeVolume
@@ -836,26 +836,13 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5884432498598312325, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1198287954}
+      addedObject: {fileID: 1198287956}
   m_SourcePrefab: {fileID: 100100000, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
 --- !u!224 &1198287953 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2931978452906747559, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
   m_PrefabInstance: {fileID: 1198287952}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1198287954
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 851629606}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ef1e18fde514e6244b501a3c830c0511, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
-  volumeSlider: {fileID: 1198287955}
 --- !u!114 &1198287955 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4796300200490615579, guid: ebf6bc5fb059e114fb484d7dd8b33356, type: 3}
@@ -867,6 +854,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &1198287956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851629606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d472a58036603ea498a60c33c536d10a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  volumeSlider: {fileID: 1198287955}
 --- !u!1 &1344114834
 GameObject:
   m_ObjectHideFlags: 0
@@ -1499,7 +1499,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0884790a7323c946894ee40eee363c3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuController
-  gameplaySceneName: Battleground
+  gameplaySceneName: Stage1
 --- !u!1 &1849819141
 GameObject:
   m_ObjectHideFlags: 0

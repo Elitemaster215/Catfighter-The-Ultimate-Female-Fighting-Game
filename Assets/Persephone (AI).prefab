@@ -2759,7 +2759,7 @@ Transform:
   m_GameObject: {fileID: 7497304974845546737}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 2.44, y: 0.15, z: -2.29}
+  m_LocalPosition: {x: 3.02, y: 0.59, z: -2.86}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3048,6 +3048,9 @@ MonoBehaviour:
   maxHealth: 100
   moveSpeed: 8
   attackCooldownDuration: 1.2
+  blockDamageReduction: 0.85
+  blockKnockbackScale: 0.25
+  blockAngle: 150
   animator: {fileID: 8398373908065403084}
   disableRootMotion: 1
   dampTime: 0.15
@@ -3097,24 +3100,42 @@ MonoBehaviour:
   enableIntelligence: 0
   perceptionInterval: 0.1
   attackRange: 3
-  defendRange: 3
   baseAggression: 0.7
   personalityVariance: 0.15
   blockSkill: 0.7
   reactionTime: {x: 0.08, y: 0.25}
   adaptRate: 0.5
   opponentMemoryWindow: 10
-  aggressiveSpacing: 1.6
-  defensiveSpacing: 3.2
   brainDrivenCombat: 0
   decisionCooldown: 0.3
   maxAttackDeferral: 1.5
   minAttackInterval: 1.25
-  enableEvasion: 0
-  evadeDuration: 0.3
-  evadeSpeedMultiplier: 1.4
-  evadeCooldown: 0.8
+  lungeEnabled: 0
+  lungeMinDistance: 1.7
+  lungeStopDistance: 1.2
+  lungeSpeed: 11
+  lungeDuration: 0.16
+  kineticMovement: 0
+  strafeSpeedMultiplier: 0.6
+  strafeMinDistance: 1.3
+  strafeMaxDistance: 2.7
+  strafeFlipTime: {x: 0.5, y: 1.4}
+  spacingCorrection: 1.2
+  aggressiveSpacing: 1.6
+  defensiveSpacing: 3.2
+  enableBlocking: 0
+  blockRange: 3
+  blockMinHold: 0.25
+  blockMaxHold: 1
+  blockReleaseDelay: 0.15
+  blockCooldown: 0.2
   counterWindow: 0.6
+  guardMax: 100
+  guardCostScale: 1.5
+  guardRegenPerSecond: 20
+  guardBreakDuration: 1.2
+  guardRecoverFraction: 0.5
+  hitStunDuration: 0.2
   attackSignalDuration: 0.6
   minStateTime: 0.35
   maxAttackStateTime: 4
@@ -3152,6 +3173,15 @@ MonoBehaviour:
   showUIPanelDelay: 1
   sceneResetDelay: 3
   isFighter1: 0
+  settleOnGround: 0
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  groundRayOriginOffset: 0.1
+  groundCheckDistance: 0.15
+  settleSpeed: 0.1
+  settleTime: 0.15
+  maxSettleWait: 3
 --- !u!114 &7078479929635768576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3958,6 +3988,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8428653370294160523}
   - component: {fileID: 6509689749191413350}
+  - component: {fileID: 311043502417254776}
   m_Layer: 0
   m_Name: Persephone (AI)
   m_TagString: Untagged
@@ -3974,7 +4005,7 @@ Transform:
   m_GameObject: {fileID: 9201776777242351153}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.13, y: -0.87, z: 0}
+  m_LocalPosition: {x: -0, y: -0.42, z: 0.05}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4033,3 +4064,25 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &311043502417254776
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9201776777242351153}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 0}

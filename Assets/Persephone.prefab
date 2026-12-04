@@ -1007,7 +1007,7 @@ Transform:
   m_GameObject: {fileID: 2942774617169680904}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 2.3569493, y: 0.15, z: -2.2195492}
+  m_LocalPosition: {x: -1.74, y: 0.59, z: -2.86}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1326,6 +1326,9 @@ MonoBehaviour:
   maxHealth: 100
   moveSpeed: 8
   attackCooldownDuration: 1.2
+  blockDamageReduction: 0.85
+  blockKnockbackScale: 0.25
+  blockAngle: 150
   animator: {fileID: 7234254973318967786}
   disableRootMotion: 1
   dampTime: 0.15
@@ -3602,6 +3605,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8269456332560728210}
   - component: {fileID: 4060744348508121012}
+  - component: {fileID: 6504512416513008314}
   m_Layer: 0
   m_Name: Persephone (Rigged)
   m_TagString: Untagged
@@ -3618,7 +3622,7 @@ Transform:
   m_GameObject: {fileID: 8757480458919565864}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.13, y: -0.87, z: 0}
+  m_LocalPosition: {x: 0, y: -0.6, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3677,6 +3681,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &6504512416513008314
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8757480458919565864}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 0}
 --- !u!1 &8897471375145158531
 GameObject:
   m_ObjectHideFlags: 0
