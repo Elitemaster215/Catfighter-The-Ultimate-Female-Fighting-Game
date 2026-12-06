@@ -12,5 +12,8 @@ EditorBuildSettings:
     path: Assets/Scenes/Stage1.unity
     guid: 7eb67572f719c284f88a1d446d102c93
   m_configObjects:
+    com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: ec49cd6ba191b59478b89172d7f3adc5, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 82246b3e53ca3174fbb91e7757aeb2b9, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 2b3e50ecf8f7b694e95dcf4366293b59, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
