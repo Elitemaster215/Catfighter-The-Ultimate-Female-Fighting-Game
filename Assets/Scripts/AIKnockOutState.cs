@@ -48,7 +48,7 @@ public class AIKnockOutState : AIState
         yield return new WaitForSeconds(sceneResetDelay);
 
         // Evaluate Match Winner vs Next Round
-        if (MatchData.HasFighter1WonMatch())
+        if (MatchData.HasFighter1WonMatch() || MatchData.HasFighter2WonMatch())
         {
             Debug.Log($"MATCH OVER: Fighter 1 Wins the Match! ({MatchData.Fighter1Wins} - {MatchData.Fighter2Wins})");
             MatchData.ResetMatch();
