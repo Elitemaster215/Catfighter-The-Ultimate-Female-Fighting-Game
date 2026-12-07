@@ -869,7 +869,7 @@ MonoBehaviour:
   attackRadius: 0.35
   preFightCheck: 1
   preFightMaxWait: 3
-  groundCheckDistance: 0.3
+  groundCheckDistance: 1
   lungeClearance: 0.3
   baseAggression: 0.7
   personalityVariance: 0.15
