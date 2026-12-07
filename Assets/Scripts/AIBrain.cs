@@ -31,6 +31,28 @@ public class AIBrain : MonoBehaviour
     [Tooltip("Roughly the upper edge of AIEngageState's in-position band (its Start Approach Distance).")]
     [SerializeField] private float attackRange = 3.0f;
 
+    [Header("Raycasts: Line of Sight, Hit Check, Pre-Fight")]
+    [Tooltip("What blocks sight and attacks (walls, props). The fighters' own colliders are always ignored, so Everything also works.")]
+    [SerializeField] private LayerMask obstacleLayers = ~0;
+    [Tooltip("What counts as ground for the pre-fight check.")]
+    [SerializeField] private LayerMask groundLayers = ~0;
+    [Tooltip("Used when a fighter has no collider to take its centre from.")]
+    [SerializeField] private float eyeHeight = 1.0f;
+    [Tooltip("Line of sight: the AI won't start an attack through a wall or prop.")]
+    [SerializeField] private bool requireLineOfSight = true;
+    [Tooltip("If sight stays blocked this long the requirement is dropped, so the AI can't stall forever.")]
+    [SerializeField] private float lineOfSightTimeout = 2f;
+    [Tooltip("Hit check: a sphere cast forward (length = Attack Range) must reach the opponent before the AI commits to an attack.")]
+    [SerializeField] private bool requireHitCheck = true;
+    [SerializeField] private float attackRadius = 0.35f;
+    [Tooltip("Pre-fight check: both fighters on the ground and a clear line between them before Idle hands over to Engage.")]
+    [SerializeField] private bool preFightCheck = true;
+    [Tooltip("The fight starts anyway after this long, with a warning, so a failed check can never freeze a match.")]
+    [SerializeField] private float preFightMaxWait = 3f;
+    [SerializeField] private float groundCheckDistance = 0.3f;
+    [Tooltip("A lunge stops this far short of any obstacle in its path.")]
+    [SerializeField] private float lungeClearance = 0.3f;
+
     [Header("Personality")]
     [Tooltip("Starting aggression. Adapts during the fight.")]
     [SerializeField, Range(0f, 1f)] private float baseAggression = 0.8f;
@@ -139,6 +161,10 @@ public class AIBrain : MonoBehaviour
     public float OpponentHealthPercent { get; private set; } = 1f;
 
     public bool IsBlocking => character != null && character.IsBlocking;
+
+    /// <summary>False when a wall or prop is between the fighters (see the Raycasts settings).</summary>
+    public bool HasLineOfSight { get; private set; } = true;
+    public float TimeWithoutLineOfSight => HasLineOfSight ? 0f : Time.time - lastLineOfSightTime;
     public bool IsGuardBroken => guardBroken;
     public float GuardPercent => guardMax > 0f ? Mathf.Clamp01(guard / guardMax) : 1f;
 
@@ -150,6 +176,11 @@ public class AIBrain : MonoBehaviour
     private AIState currentState;
     private float stateEnterTime;
     private Rigidbody rb;
+    private Collider ownCollider;
+    private Collider opponentCollider;
+    private readonly RaycastHit[] rayBuffer = new RaycastHit[16];
+    private float lastLineOfSightTime;
+    private float preFightRequestTime = -1f;
 
     private AIBrain opponentBrain;
     private BaseCharacter opponentCharacter;
@@ -215,6 +246,8 @@ public class AIBrain : MonoBehaviour
         }
 
         rb = GetComponentInParent<Rigidbody>();
+        ownCollider = rb != null ? rb.GetComponent<Collider>() : null;
+        lastLineOfSightTime = Time.time;
 
         personalityAggression = Mathf.Clamp01(
             baseAggression + Random.Range(-personalityVariance, personalityVariance));
@@ -302,6 +335,8 @@ public class AIBrain : MonoBehaviour
         ResetStuckWindow();
         currentState.EnterState();
 
+        if (newState == idleState) preFightRequestTime = -1f;
+
         if (enableIntelligence && newState == attackState)
         {
             lastAttackStartTime = Time.time;
@@ -330,6 +365,12 @@ public class AIBrain : MonoBehaviour
         bool combatState = newState == engageState || newState == attackState;
         if (combatState && !HasValidTarget) return false;                             // nothing to fight
 
+        // Pre-fight check: Idle keeps asking, and is told "not yet" until the arena is ready
+        if (preFightCheck && newState == engageState && currentState == idleState && !PreFightCheckPassed())
+        {
+            return false;
+        }
+
         if (brainDrivenCombat && newState == attackState && currentState == engageState)
         {
             return ApproveAttack();
@@ -348,9 +389,15 @@ public class AIBrain : MonoBehaviour
         // Guard up or just got hit: not now
         if (IsBlocking || now < hitStunUntil) return DeclineAttack();
 
+        // No attacking through walls or props
+        if (LineOfSightRequired && !HasLineOfSight) return DeclineAttack();
+
         if (attackDeferralStart < 0f) attackDeferralStart = now;
         bool deferralExpired = now - attackDeferralStart >= maxAttackDeferral;
         bool counter = now < counterUntil && counterApproved;
+
+        // A swing that can't reach the opponent is held back, but only until the deferral cap so it never stalls
+        if (requireHitCheck && !deferralExpired && !CanHitOpponent()) return DeclineAttack();
 
         if (counter || deferralExpired) return ApproveAndReset();
 
@@ -522,7 +569,7 @@ public class AIBrain : MonoBehaviour
         if (IsBlocking || guardBroken || Time.time < hitStunUntil) return; // planted guard / knockback reads
         if (DistanceToOpponent < strafeMinDistance || DistanceToOpponent > strafeMaxDistance) return;
 
-        if (Time.time >= nextStrafeFlip)
+        if (Time.time >= nextStrafeFlip && HasLineOfSight)
         {
             strafeDir = Random.value > 0.5f ? 1f : -1f;
             // Aggressive fighters change direction more often
@@ -557,10 +604,12 @@ public class AIBrain : MonoBehaviour
         float distance = toOpponent.magnitude;
         if (distance < lungeMinDistance || distance < 0.01f) return;
 
-        float travelTime = Mathf.Min(lungeDuration, (distance - lungeStopDistance) / lungeSpeed);
+        Vector3 direction = toOpponent / distance;
+        float travelDistance = Mathf.Min(distance - lungeStopDistance, GetClearLungeDistance(direction, distance));
+        float travelTime = Mathf.Min(lungeDuration, travelDistance / lungeSpeed);
         if (travelTime <= 0f) return;
 
-        lungeDirection = toOpponent / distance;
+        lungeDirection = direction;
         lunging = true;
         lungeEndTime = Time.time + travelTime;
     }
@@ -572,6 +621,7 @@ public class AIBrain : MonoBehaviour
         opponentBrain = opponentTarget != null ? opponentTarget.GetComponentInParent<AIBrain>() : null;
         opponentCharacter = opponentTarget != null ? opponentTarget.GetComponentInParent<BaseCharacter>() : null;
         CacheOpponentAnimator();
+        CacheOpponentCollider();
     }
 
     private void CacheOpponentAnimator()
@@ -619,6 +669,8 @@ public class AIBrain : MonoBehaviour
         prevOpponentAttacking = false;
         hasSample = false;
         opponentAttackTimes.Clear();
+        HasLineOfSight = true;
+        lastLineOfSightTime = Time.time;
         lastBlockRollAttackId = -1;
         blockPlanned = false;
     }
@@ -648,6 +700,9 @@ public class AIBrain : MonoBehaviour
         }
         lastOpponentPosition = opponentTarget.position;
         lastPerceptionTime = now;
+
+        HasLineOfSight = CheckLineOfSight();
+        if (HasLineOfSight) lastLineOfSightTime = now;
         hasSample = true;
 
         Vector3 opponentForward = opponentTarget.forward;
@@ -787,6 +842,162 @@ public class AIBrain : MonoBehaviour
         }
     }
 
+    // ================== Raycasts: line of sight, hit check, pre-fight ==================
+
+    private Transform OpponentRoot => opponentCharacter != null ? opponentCharacter.transform : opponentTarget;
+
+    // Sight is only required while it hasn't been blocked for too long, so a bad obstacle layer can't stall a fight
+    private bool LineOfSightRequired => requireLineOfSight && TimeWithoutLineOfSight < lineOfSightTimeout;
+
+    private void CacheOpponentCollider()
+    {
+        opponentCollider = null;
+        if (opponentTarget == null) return;
+
+        Rigidbody opponentRb = opponentTarget.GetComponentInParent<Rigidbody>();
+        opponentCollider = opponentRb != null
+            ? opponentRb.GetComponent<Collider>()
+            : opponentTarget.GetComponentInChildren<Collider>();
+    }
+
+    private Vector3 GetBodyCenter(Transform root, Collider col)
+    {
+        // Collider centre works whether the pivot is at the feet or the middle of the body
+        if (col != null) return col.bounds.center;
+        return root.position + Vector3.up * eyeHeight;
+    }
+
+    private bool IsOwn(Transform t)
+    {
+        return t.IsChildOf(transform);
+    }
+
+    private bool IsOpponent(Transform t)
+    {
+        Transform root = OpponentRoot;
+        return root != null && t.IsChildOf(root);
+    }
+
+    /// <summary>Line of sight: true if nothing except the two fighters is between them.</summary>
+    public bool CheckLineOfSight()
+    {
+        if (opponentTarget == null) return false;
+
+        Vector3 from = GetBodyCenter(transform, ownCollider);
+        Vector3 to = GetBodyCenter(opponentTarget, opponentCollider);
+        Vector3 delta = to - from;
+        float distance = delta.magnitude;
+        if (distance < 0.01f) return true;
+
+        int count = Physics.RaycastNonAlloc(from, delta / distance, rayBuffer, distance,
+            obstacleLayers, QueryTriggerInteraction.Ignore);
+
+        for (int i = 0; i < count; i++)
+        {
+            Transform t = rayBuffer[i].transform;
+            if (IsOwn(t) || IsOpponent(t)) continue;
+            return false; // a wall or prop is in the way
+        }
+        return true;
+    }
+
+    /// <summary>
+    /// Hit check: a sphere cast straight ahead (length = Attack Range). True only if the first
+    /// thing it reaches is the opponent, i.e. a swing now would have something to hit.
+    /// </summary>
+    public bool CanHitOpponent()
+    {
+        if (!HasValidTarget) return false;
+
+        Vector3 forward = character != null ? character.transform.forward : transform.forward;
+        forward.y = 0f;
+        if (forward.sqrMagnitude < 0.0001f) return false;
+        forward.Normalize();
+
+        Vector3 origin = GetBodyCenter(transform, ownCollider);
+        int count = Physics.SphereCastNonAlloc(origin, attackRadius, forward, rayBuffer, attackRange,
+            obstacleLayers, QueryTriggerInteraction.Ignore);
+
+        float nearest = float.MaxValue;
+        bool opponentFirst = false;
+        for (int i = 0; i < count; i++)
+        {
+            Transform t = rayBuffer[i].transform;
+            if (IsOwn(t)) continue;
+
+            if (rayBuffer[i].distance < nearest)
+            {
+                nearest = rayBuffer[i].distance;
+                opponentFirst = IsOpponent(t);
+            }
+        }
+        return opponentFirst;
+    }
+
+    // How far a lunge can travel before an obstacle, minus a small clearance
+    private float GetClearLungeDistance(Vector3 direction, float maxDistance)
+    {
+        Vector3 origin = GetBodyCenter(transform, ownCollider);
+        int count = Physics.RaycastNonAlloc(origin, direction, rayBuffer, maxDistance,
+            obstacleLayers, QueryTriggerInteraction.Ignore);
+
+        float clear = maxDistance;
+        for (int i = 0; i < count; i++)
+        {
+            Transform t = rayBuffer[i].transform;
+            if (IsOwn(t) || IsOpponent(t)) continue;
+            clear = Mathf.Min(clear, rayBuffer[i].distance - lungeClearance);
+        }
+        return Mathf.Max(0f, clear);
+    }
+
+    // Pre-fight check, asked for every frame once Idle's timer finishes. Passes when both
+    // fighters are on the ground and there is a clear line between them. After preFightMaxWait
+    // the fight starts anyway, so this can never freeze a match.
+    private bool PreFightCheckPassed()
+    {
+        if (preFightRequestTime < 0f) preFightRequestTime = Time.time;
+
+        string reason = null;
+        if (!HasGroundBelow(ownCollider, transform)) reason = "this fighter is not on the ground";
+        else if (!HasGroundBelow(opponentCollider, OpponentRoot)) reason = "the opponent is not on the ground";
+        else if (!CheckLineOfSight()) reason = "line of sight to the opponent is blocked";
+
+        if (reason == null)
+        {
+            preFightRequestTime = -1f;
+            return true;
+        }
+
+        if (Time.time - preFightRequestTime >= preFightMaxWait)
+        {
+            Debug.LogWarning($"[{name}] Pre-fight check timed out ({reason}). Starting the fight anyway.");
+            preFightRequestTime = -1f;
+            return true;
+        }
+        return false;
+    }
+
+    private bool HasGroundBelow(Collider col, Transform root)
+    {
+        if (root == null) return false;
+
+        const float originOffset = 0.1f;
+        Vector3 origin = col != null
+            ? new Vector3(col.bounds.center.x, col.bounds.min.y + originOffset, col.bounds.center.z)
+            : root.position + Vector3.up * originOffset;
+
+        int count = Physics.RaycastNonAlloc(origin, Vector3.down, rayBuffer, originOffset + groundCheckDistance,
+            groundLayers, QueryTriggerInteraction.Ignore);
+
+        for (int i = 0; i < count; i++)
+        {
+            if (rayBuffer[i].transform.IsChildOf(root)) continue; // the fighter's own colliders
+            return true;
+        }
+        return false;
+    }
+
     // ================== Safety ==================
 
     private void Arbitrate()
@@ -865,5 +1076,18 @@ public class AIBrain : MonoBehaviour
         Gizmos.color = Color.green;
         Gizmos.DrawWireSphere(transform.position, strafeMinDistance);
         Gizmos.DrawWireSphere(transform.position, strafeMaxDistance);
+
+        if (Application.isPlaying && opponentTarget != null)
+        {
+            // Green = clear line of sight, red = blocked
+            Gizmos.color = HasLineOfSight ? Color.green : Color.red;
+            Gizmos.DrawLine(GetBodyCenter(transform, ownCollider), GetBodyCenter(opponentTarget, opponentCollider));
+
+            // Hit check reach
+            Gizmos.color = Color.magenta;
+            Vector3 origin = GetBodyCenter(transform, ownCollider);
+            Gizmos.DrawLine(origin, origin + transform.forward * attackRange);
+            Gizmos.DrawWireSphere(origin + transform.forward * attackRange, attackRadius);
+        }
     }
 }

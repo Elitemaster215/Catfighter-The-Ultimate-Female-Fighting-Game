@@ -1,252 +1,696 @@
 fileFormatVersion: 2
 guid: 9d5cd3e9b51fbee49b5ed35af372521e
-timeCreated: 1495868259
-licenseType: Store
+AssetOrigin:
+  serializedVersion: 1
+  productId: 92811
+  packageName: Beauty and the Brutes (Character Edition)
+  packageVersion: 2.0
+  assetPath: Assets/AllStarCharacterLibrary/Characters/Athena/Athena.FBX
+  uploadId: 220426
 ModelImporter:
-  serializedVersion: 18
-  fileIDToRecycleName:
-    100000: Arrow
-    100002: //RootNode
-    100004: Athena
-    100006: Bow
-    100008: Bowstring
-    100010: Broadsword
-    100012: Broadsword02
-    100014: Gladius
-    100016: Gladius02
-    100018: Hammer
-    100020: Head
-    100022: Hips
-    100024: L Calf
-    100026: L Clavicle
-    100028: L Finger0
-    100030: L Finger01
-    100032: L Finger02
-    100034: L Finger1
-    100036: L Finger11
-    100038: L Finger12
-    100040: L Finger2
-    100042: L Finger21
-    100044: L Finger22
-    100046: L Finger3
-    100048: L Finger31
-    100050: L Finger32
-    100052: L Finger4
-    100054: L Finger41
-    100056: L Finger42
-    100058: L Foot
-    100060: L Forearm
-    100062: L Hand
-    100064: L Thigh
-    100066: L Toe0
-    100068: L UpperArm
-    100070: L Weapon
-    100072: Longsword
-    100074: Neck
-    100076: Origin
-    100078: R Calf
-    100080: R Clavicle
-    100082: R Finger0
-    100084: R Finger01
-    100086: R Finger02
-    100088: R Finger1
-    100090: R Finger11
-    100092: R Finger12
-    100094: R Finger2
-    100096: R Finger21
-    100098: R Finger22
-    100100: R Finger3
-    100102: R Finger31
-    100104: R Finger32
-    100106: R Finger4
-    100108: R Finger41
-    100110: R Finger42
-    100112: R Foot
-    100114: R Forearm
-    100116: R Hand
-    100118: R Thigh
-    100120: R Toe0
-    100122: R UpperArm
-    100124: R Weapon
-    100126: ROOT
-    100128: Shield01
-    100130: Shield02
-    100132: Shield03
-    100134: Spear
-    100136: Spine
-    100138: Spine1
-    100140: Gladius2
-    100142: Shield05
-    400000: Arrow
-    400002: //RootNode
-    400004: Athena
-    400006: Bow
-    400008: Bowstring
-    400010: Broadsword
-    400012: Broadsword02
-    400014: Gladius
-    400016: Gladius02
-    400018: Hammer
-    400020: Head
-    400022: Hips
-    400024: L Calf
-    400026: L Clavicle
-    400028: L Finger0
-    400030: L Finger01
-    400032: L Finger02
-    400034: L Finger1
-    400036: L Finger11
-    400038: L Finger12
-    400040: L Finger2
-    400042: L Finger21
-    400044: L Finger22
-    400046: L Finger3
-    400048: L Finger31
-    400050: L Finger32
-    400052: L Finger4
-    400054: L Finger41
-    400056: L Finger42
-    400058: L Foot
-    400060: L Forearm
-    400062: L Hand
-    400064: L Thigh
-    400066: L Toe0
-    400068: L UpperArm
-    400070: L Weapon
-    400072: Longsword
-    400074: Neck
-    400076: Origin
-    400078: R Calf
-    400080: R Clavicle
-    400082: R Finger0
-    400084: R Finger01
-    400086: R Finger02
-    400088: R Finger1
-    400090: R Finger11
-    400092: R Finger12
-    400094: R Finger2
-    400096: R Finger21
-    400098: R Finger22
-    400100: R Finger3
-    400102: R Finger31
-    400104: R Finger32
-    400106: R Finger4
-    400108: R Finger41
-    400110: R Finger42
-    400112: R Foot
-    400114: R Forearm
-    400116: R Hand
-    400118: R Thigh
-    400120: R Toe0
-    400122: R UpperArm
-    400124: R Weapon
-    400126: ROOT
-    400128: Shield01
-    400130: Shield02
-    400132: Shield03
-    400134: Spear
-    400136: Spine
-    400138: Spine1
-    400140: Gladius2
-    400142: Shield05
-    2300000: Arrow
-    2300002: Broadsword
-    2300004: Broadsword02
-    2300006: Gladius
-    2300008: Gladius02
-    2300010: Hammer
-    2300012: Longsword
-    2300014: Shield01
-    2300016: Shield02
-    2300018: Shield03
-    2300020: Spear
-    2300022: Gladius2
-    2300024: Shield05
-    3300000: Arrow
-    3300002: Broadsword
-    3300004: Broadsword02
-    3300006: Gladius
-    3300008: Gladius02
-    3300010: Hammer
-    3300012: Longsword
-    3300014: Shield01
-    3300016: Shield02
-    3300018: Shield03
-    3300020: Spear
-    3300022: Gladius2
-    3300024: Shield05
-    4300000: Athena
-    4300002: Head
-    4300004: Gladius02
-    4300006: Arrow
-    4300008: Broadsword
-    4300010: Broadsword02
-    4300012: Hammer
-    4300014: Longsword
-    4300016: Spear
-    4300018: Gladius
-    4300020: Shield01
-    4300022: Shield02
-    4300024: Shield03
-    4300026: Bow
-    4300028: Gladius2
-    4300030: Shield05
-    7400000: Take 001
-    9500000: //RootNode
-    13700000: Athena
-    13700002: Bow
-    13700004: Head
+  serializedVersion: 24200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Arrow
+  - first:
+      1: 100002
+    second: //RootNode
+  - first:
+      1: 100004
+    second: Athena
+  - first:
+      1: 100006
+    second: Bow
+  - first:
+      1: 100008
+    second: Bowstring
+  - first:
+      1: 100010
+    second: Broadsword
+  - first:
+      1: 100012
+    second: Broadsword02
+  - first:
+      1: 100014
+    second: Gladius
+  - first:
+      1: 100016
+    second: Gladius02
+  - first:
+      1: 100018
+    second: Hammer
+  - first:
+      1: 100020
+    second: Head
+  - first:
+      1: 100022
+    second: Hips
+  - first:
+      1: 100024
+    second: L Calf
+  - first:
+      1: 100026
+    second: L Clavicle
+  - first:
+      1: 100028
+    second: L Finger0
+  - first:
+      1: 100030
+    second: L Finger01
+  - first:
+      1: 100032
+    second: L Finger02
+  - first:
+      1: 100034
+    second: L Finger1
+  - first:
+      1: 100036
+    second: L Finger11
+  - first:
+      1: 100038
+    second: L Finger12
+  - first:
+      1: 100040
+    second: L Finger2
+  - first:
+      1: 100042
+    second: L Finger21
+  - first:
+      1: 100044
+    second: L Finger22
+  - first:
+      1: 100046
+    second: L Finger3
+  - first:
+      1: 100048
+    second: L Finger31
+  - first:
+      1: 100050
+    second: L Finger32
+  - first:
+      1: 100052
+    second: L Finger4
+  - first:
+      1: 100054
+    second: L Finger41
+  - first:
+      1: 100056
+    second: L Finger42
+  - first:
+      1: 100058
+    second: L Foot
+  - first:
+      1: 100060
+    second: L Forearm
+  - first:
+      1: 100062
+    second: L Hand
+  - first:
+      1: 100064
+    second: L Thigh
+  - first:
+      1: 100066
+    second: L Toe0
+  - first:
+      1: 100068
+    second: L UpperArm
+  - first:
+      1: 100070
+    second: L Weapon
+  - first:
+      1: 100072
+    second: Longsword
+  - first:
+      1: 100074
+    second: Neck
+  - first:
+      1: 100076
+    second: Origin
+  - first:
+      1: 100078
+    second: R Calf
+  - first:
+      1: 100080
+    second: R Clavicle
+  - first:
+      1: 100082
+    second: R Finger0
+  - first:
+      1: 100084
+    second: R Finger01
+  - first:
+      1: 100086
+    second: R Finger02
+  - first:
+      1: 100088
+    second: R Finger1
+  - first:
+      1: 100090
+    second: R Finger11
+  - first:
+      1: 100092
+    second: R Finger12
+  - first:
+      1: 100094
+    second: R Finger2
+  - first:
+      1: 100096
+    second: R Finger21
+  - first:
+      1: 100098
+    second: R Finger22
+  - first:
+      1: 100100
+    second: R Finger3
+  - first:
+      1: 100102
+    second: R Finger31
+  - first:
+      1: 100104
+    second: R Finger32
+  - first:
+      1: 100106
+    second: R Finger4
+  - first:
+      1: 100108
+    second: R Finger41
+  - first:
+      1: 100110
+    second: R Finger42
+  - first:
+      1: 100112
+    second: R Foot
+  - first:
+      1: 100114
+    second: R Forearm
+  - first:
+      1: 100116
+    second: R Hand
+  - first:
+      1: 100118
+    second: R Thigh
+  - first:
+      1: 100120
+    second: R Toe0
+  - first:
+      1: 100122
+    second: R UpperArm
+  - first:
+      1: 100124
+    second: R Weapon
+  - first:
+      1: 100126
+    second: ROOT
+  - first:
+      1: 100128
+    second: Shield01
+  - first:
+      1: 100130
+    second: Shield02
+  - first:
+      1: 100132
+    second: Shield03
+  - first:
+      1: 100134
+    second: Spear
+  - first:
+      1: 100136
+    second: Spine
+  - first:
+      1: 100138
+    second: Spine1
+  - first:
+      1: 100140
+    second: Gladius2
+  - first:
+      1: 100142
+    second: Shield05
+  - first:
+      4: 400000
+    second: Arrow
+  - first:
+      4: 400002
+    second: //RootNode
+  - first:
+      4: 400004
+    second: Athena
+  - first:
+      4: 400006
+    second: Bow
+  - first:
+      4: 400008
+    second: Bowstring
+  - first:
+      4: 400010
+    second: Broadsword
+  - first:
+      4: 400012
+    second: Broadsword02
+  - first:
+      4: 400014
+    second: Gladius
+  - first:
+      4: 400016
+    second: Gladius02
+  - first:
+      4: 400018
+    second: Hammer
+  - first:
+      4: 400020
+    second: Head
+  - first:
+      4: 400022
+    second: Hips
+  - first:
+      4: 400024
+    second: L Calf
+  - first:
+      4: 400026
+    second: L Clavicle
+  - first:
+      4: 400028
+    second: L Finger0
+  - first:
+      4: 400030
+    second: L Finger01
+  - first:
+      4: 400032
+    second: L Finger02
+  - first:
+      4: 400034
+    second: L Finger1
+  - first:
+      4: 400036
+    second: L Finger11
+  - first:
+      4: 400038
+    second: L Finger12
+  - first:
+      4: 400040
+    second: L Finger2
+  - first:
+      4: 400042
+    second: L Finger21
+  - first:
+      4: 400044
+    second: L Finger22
+  - first:
+      4: 400046
+    second: L Finger3
+  - first:
+      4: 400048
+    second: L Finger31
+  - first:
+      4: 400050
+    second: L Finger32
+  - first:
+      4: 400052
+    second: L Finger4
+  - first:
+      4: 400054
+    second: L Finger41
+  - first:
+      4: 400056
+    second: L Finger42
+  - first:
+      4: 400058
+    second: L Foot
+  - first:
+      4: 400060
+    second: L Forearm
+  - first:
+      4: 400062
+    second: L Hand
+  - first:
+      4: 400064
+    second: L Thigh
+  - first:
+      4: 400066
+    second: L Toe0
+  - first:
+      4: 400068
+    second: L UpperArm
+  - first:
+      4: 400070
+    second: L Weapon
+  - first:
+      4: 400072
+    second: Longsword
+  - first:
+      4: 400074
+    second: Neck
+  - first:
+      4: 400076
+    second: Origin
+  - first:
+      4: 400078
+    second: R Calf
+  - first:
+      4: 400080
+    second: R Clavicle
+  - first:
+      4: 400082
+    second: R Finger0
+  - first:
+      4: 400084
+    second: R Finger01
+  - first:
+      4: 400086
+    second: R Finger02
+  - first:
+      4: 400088
+    second: R Finger1
+  - first:
+      4: 400090
+    second: R Finger11
+  - first:
+      4: 400092
+    second: R Finger12
+  - first:
+      4: 400094
+    second: R Finger2
+  - first:
+      4: 400096
+    second: R Finger21
+  - first:
+      4: 400098
+    second: R Finger22
+  - first:
+      4: 400100
+    second: R Finger3
+  - first:
+      4: 400102
+    second: R Finger31
+  - first:
+      4: 400104
+    second: R Finger32
+  - first:
+      4: 400106
+    second: R Finger4
+  - first:
+      4: 400108
+    second: R Finger41
+  - first:
+      4: 400110
+    second: R Finger42
+  - first:
+      4: 400112
+    second: R Foot
+  - first:
+      4: 400114
+    second: R Forearm
+  - first:
+      4: 400116
+    second: R Hand
+  - first:
+      4: 400118
+    second: R Thigh
+  - first:
+      4: 400120
+    second: R Toe0
+  - first:
+      4: 400122
+    second: R UpperArm
+  - first:
+      4: 400124
+    second: R Weapon
+  - first:
+      4: 400126
+    second: ROOT
+  - first:
+      4: 400128
+    second: Shield01
+  - first:
+      4: 400130
+    second: Shield02
+  - first:
+      4: 400132
+    second: Shield03
+  - first:
+      4: 400134
+    second: Spear
+  - first:
+      4: 400136
+    second: Spine
+  - first:
+      4: 400138
+    second: Spine1
+  - first:
+      4: 400140
+    second: Gladius2
+  - first:
+      4: 400142
+    second: Shield05
+  - first:
+      23: 2300000
+    second: Arrow
+  - first:
+      23: 2300002
+    second: Broadsword
+  - first:
+      23: 2300004
+    second: Broadsword02
+  - first:
+      23: 2300006
+    second: Gladius
+  - first:
+      23: 2300008
+    second: Gladius02
+  - first:
+      23: 2300010
+    second: Hammer
+  - first:
+      23: 2300012
+    second: Longsword
+  - first:
+      23: 2300014
+    second: Shield01
+  - first:
+      23: 2300016
+    second: Shield02
+  - first:
+      23: 2300018
+    second: Shield03
+  - first:
+      23: 2300020
+    second: Spear
+  - first:
+      23: 2300022
+    second: Gladius2
+  - first:
+      23: 2300024
+    second: Shield05
+  - first:
+      33: 3300000
+    second: Arrow
+  - first:
+      33: 3300002
+    second: Broadsword
+  - first:
+      33: 3300004
+    second: Broadsword02
+  - first:
+      33: 3300006
+    second: Gladius
+  - first:
+      33: 3300008
+    second: Gladius02
+  - first:
+      33: 3300010
+    second: Hammer
+  - first:
+      33: 3300012
+    second: Longsword
+  - first:
+      33: 3300014
+    second: Shield01
+  - first:
+      33: 3300016
+    second: Shield02
+  - first:
+      33: 3300018
+    second: Shield03
+  - first:
+      33: 3300020
+    second: Spear
+  - first:
+      33: 3300022
+    second: Gladius2
+  - first:
+      33: 3300024
+    second: Shield05
+  - first:
+      43: 4300000
+    second: Athena
+  - first:
+      43: 4300002
+    second: Head
+  - first:
+      43: 4300004
+    second: Gladius02
+  - first:
+      43: 4300006
+    second: Arrow
+  - first:
+      43: 4300008
+    second: Broadsword
+  - first:
+      43: 4300010
+    second: Broadsword02
+  - first:
+      43: 4300012
+    second: Hammer
+  - first:
+      43: 4300014
+    second: Longsword
+  - first:
+      43: 4300016
+    second: Spear
+  - first:
+      43: 4300018
+    second: Gladius
+  - first:
+      43: 4300020
+    second: Shield01
+  - first:
+      43: 4300022
+    second: Shield02
+  - first:
+      43: 4300024
+    second: Shield03
+  - first:
+      43: 4300026
+    second: Bow
+  - first:
+      43: 4300028
+    second: Gladius2
+  - first:
+      43: 4300030
+    second: Shield05
+  - first:
+      74: 7400000
+    second: Take 001
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Athena
+  - first:
+      137: 13700002
+    second: Bow
+  - first:
+      137: 13700004
+    second: Head
+  externalObjects: {}
   materials:
-    importMaterials: 1
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
+    materialLocation: 0
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
+    resampleCurves: 1
     optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
     motionNodeName: 
     animationImportErrors: 
-    animationImportWarnings: "MuscleClip 'Athena' conversion warning: Bone length
-      is different in avatar and animation\n\n     'L Calf' : position error = 1.535145
-      mm\n\n     'L Foot' : position error = 14.559540 mm\n\n     'L Toe0' : position
-      error = 10.746618 mm\n\n     'R Calf' : position error = 1.535309 mm\n\n    
-      'R Foot' : position error = 14.559376 mm\n\n     'R Toe0' : position error
-      = 10.746770 mm\n\n"
+    animationImportWarnings: 
     animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
     animationCompression: 3
-    animationRotationError: .5
-    animationPositionError: .5
-    animationScaleError: .5
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
     animationWrapMode: 0
     extraExposedTransformPaths: []
-    clipAnimations: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Take 001
+      takeName: Take 001
+      internalID: 7400000
+      firstFrame: 0
+      lastFrame: 1
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
     isReadable: 1
   meshes:
     lODScreenPercentages: []
     globalScale: 1
     meshCompression: 0
     addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
+    importVisibility: 0
     importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
     swapUVChannels: 0
     generateSecondaryUV: 0
     useFileUnits: 1
-    optimizeMeshForGPU: 1
     keepQuads: 0
     weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 1
     secondaryUVAngleDistortion: 8
     secondaryUVAreaDistortion: 15.000001
     secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
     useFileScale: 1
+    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
-    splitTangentsAcrossUV: 1
     normalImportMode: 0
-    tangentImportMode: 1
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
   importAnimation: 1
-  copyAvatar: 0
   humanDescription:
+    serializedVersion: 3
     human:
     - boneName: Hips
       humanName: Hips
@@ -306,14 +750,6 @@ ModelImporter:
         modified: 0
     - boneName: Spine
       humanName: Spine
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Spine1
-      humanName: Chest
       limit:
         min: {x: 0, y: 0, z: 0}
         max: {x: 0, y: 0, z: 0}
@@ -488,7 +924,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: L Finger3
+    - boneName: Bowstring
       humanName: Left Ring Proximal
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -640,391 +1076,383 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: L Finger32
-      humanName: Left Ring Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: L Finger31
-      humanName: Left Ring Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
     skeleton:
-    - name: Athena(Clone)
+    - name: Athena (Rigged)(Clone)
+      parentName: 
       position: {x: 0, y: 0, z: 0}
       rotation: {x: 0, y: 0, z: 0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-      transformModified: 1
     - name: Athena
-      position: {x: 0, y: 0, z: 0}
-      rotation: {x: -.707106829, y: 0, z: 0, w: .707106709}
-      scale: {x: 1.00916266, y: 1.00916266, z: 1.00916266}
-      transformModified: 1
-    - name: Bow
-      position: {x: -.378740758, y: .933492839, z: -.110340267}
-      rotation: {x: .165355995, y: -.014054941, z: -.62950635, w: .759066284}
-      scale: {x: 1.0000006, y: .999999821, z: 1.00000036}
-      transformModified: 1
-    - name: Origin
-      position: {x: 0, y: 0, z: 0}
-      rotation: {x: -.707106829, y: 0, z: -0, w: .707106829}
-      scale: {x: 1, y: 1, z: 1}
-      transformModified: 1
+      parentName: Athena (Rigged)(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1.0091627, y: 1.0091627, z: 1.0091627}
     - name: ROOT
-      position: {x: -2.99999989e-08, y: 0, z: 0}
-      rotation: {x: 3.03368069e-14, y: -4.7415142e-08, z: -6.37471146e-07, w: 1}
+      parentName: Athena (Rigged)(Clone)
+      position: {x: -0.00000003, y: 0, z: 0}
+      rotation: {x: 1.1098636e-16, y: 5.684342e-14, z: -0.0000006322028, w: 1}
       scale: {x: 1, y: 1, z: 1}
-      transformModified: 1
     - name: Hips
-      position: {x: -0, y: 1.01199996, z: .023}
-      rotation: {x: .500000656, y: -.500000656, z: -.499999344, w: .499999374}
-      scale: {x: .999999881, y: 1, z: .999999881}
-      transformModified: 1
-    - name: L Thigh
-      position: {x: 1.1920929e-07, y: 8.8080327e-08, z: .0849768445}
-      rotation: {x: .00891207159, y: .999722481, z: .018925475, w: .0108357882}
-      scale: {x: 1, y: 1.00000024, z: .99999994}
-      transformModified: 1
-    - name: L Calf
-      position: {x: -.420627713, y: 2.38418574e-09, z: 0}
-      rotation: {x: 2.5033613e-09, y: -5.9574333e-08, z: .0146586196, w: .999892592}
-      scale: {x: 1.00000036, y: .999999821, z: 1.00000024}
-      transformModified: 1
-    - name: L Foot
-      position: {x: -.486025214, y: -1.19209287e-09, z: -5.72204577e-08}
-      rotation: {x: -.0607374609, y: .101364851, z: -.0130443415, w: .992907822}
-      scale: {x: .99999994, y: 1.00000024, z: 1.00000012}
-      transformModified: 1
-    - name: L Toe0
-      position: {x: -.0983637869, y: .128418326, z: 0}
-      rotation: {x: 1.4378098e-07, y: -1.73403976e-08, z: -.707106829, w: .707106829}
-      scale: {x: .999999702, y: 1, z: 1.00000012}
-      transformModified: 1
-    - name: R Thigh
-      position: {x: -1.1920929e-07, y: -9.8492734e-09, z: -.0849768594}
-      rotation: {x: .00869946834, y: .99975723, z: -.0194882806, w: -.00547742844}
-      scale: {x: 1.00000012, y: 1.00000024, z: 1}
-      transformModified: 1
-    - name: R Calf
-      position: {x: -.420627534, y: 8.3446503e-09, z: 3.81469718e-08}
-      rotation: {x: 1.44914543e-08, y: 5.98235204e-08, z: .0146586215, w: .999892592}
-      scale: {x: .999999762, y: .999999762, z: .999999881}
-      transformModified: 1
-    - name: R Foot
-      position: {x: -.486025184, y: 5.96046434e-10, z: -9.5367426e-08}
-      rotation: {x: .0607374385, y: -.101364888, z: -.0130443312, w: .992907822}
-      scale: {x: .99999994, y: 1, z: .999999702}
-      transformModified: 1
-    - name: R Toe0
-      position: {x: -.0983639807, y: .128418401, z: 0}
-      rotation: {x: 3.68988502e-08, y: 5.24801536e-09, z: -.707106829, w: .707106709}
-      scale: {x: .99999994, y: 1.00000072, z: 1.00000024}
-      transformModified: 1
+      parentName: ROOT
+      position: {x: -0.000001289394, y: 1.019763, z: 0.022735}
+      rotation: {x: 0.5000013, y: -0.50000006, z: -0.4999993, w: 0.49999928}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
     - name: Spine
-      position: {x: -.109561533, y: -.000111052985, z: 1.53615986e-07}
-      rotation: {x: -2.06792015e-06, y: 6.25598091e-07, z: -.000398166536, w: .99999994}
-      scale: {x: .99999994, y: .999999881, z: .999999881}
-      transformModified: 1
+      parentName: Hips
+      position: {x: -0.10956146, y: -0.00011115074, z: 0.000000076293944}
+      rotation: {x: -0.0000013428994, y: 0.0000005060704, z: -0.00039776962, w: 0.99999994}
+      scale: {x: 1, y: 1, z: 1}
     - name: Spine1
-      position: {x: -.151355356, y: -.000168769358, z: -4.81198636e-09}
-      rotation: {x: -7.65706876e-09, y: -1.76010559e-07, z: .0392599963, w: .999229014}
-      scale: {x: 1.00000012, y: 1.00000012, z: 1.00000012}
-      transformModified: 1
+      parentName: Spine
+      position: {x: -0.15135536, y: -0.00016878366, z: 0}
+      rotation: {x: -0.00000071567314, y: -0.000000038037356, z: 0.039260074, w: 0.999229}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
     - name: L Clavicle
-      position: {x: -.191685095, y: -.0199655332, z: .0414172895}
-      rotation: {x: .707106769, y: .00028150421, z: -.707106769, w: .00028150421}
-      scale: {x: 1, y: .999999881, z: .999999702}
-      transformModified: 1
+      parentName: Spine1
+      position: {x: -0.19168487, y: -0.019965619, z: 0.041417353}
+      rotation: {x: 0.70697576, y: -0.013611431, z: -0.70697576, w: -0.013611431}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1.0000001}
     - name: L UpperArm
-      position: {x: -.110470057, y: 1.90734859e-08, z: -3.05175774e-07}
-      rotation: {x: -.0624609366, y: -.0132438224, z: -.00643197261, w: .997938871}
-      scale: {x: .999999821, y: 1, z: .99999994}
-      transformModified: 1
+      parentName: L Clavicle
+      position: {x: -0.11046999, y: -0.000000014305114, z: 0}
+      rotation: {x: -0.084522255, y: -0.013500242, z: -0.006136733, w: 0.99631125}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.99999994}
     - name: L Forearm
-      position: {x: -.24418205, y: 1.43051144e-08, z: 0}
-      rotation: {x: -7.13528934e-08, y: -1.7989187e-08, z: .0430445634, w: .999073207}
-      scale: {x: 1.00000012, y: .999999881, z: 1.00000024}
-      transformModified: 1
+      parentName: L UpperArm
+      position: {x: -0.24418212, y: -0.000000042915342, z: -0.000000076293944}
+      rotation: {x: 0.000000051823566, y: -0.00000007234215, z: 0.04304456, w: 0.9990732}
+      scale: {x: 1, y: 1.0000001, z: 0.9999999}
     - name: L Hand
-      position: {x: -.238291621, y: -2.38418574e-09, z: 0}
-      rotation: {x: -.625746369, y: -.0270291977, z: .0102772908, w: .779490471}
-      scale: {x: .999999881, y: 1.00000012, z: 1.00000024}
-      transformModified: 1
-    - name: L Finger0
-      position: {x: -.00787933357, y: .011542663, z: -.0191378295}
-      rotation: {x: .62042594, y: -.268247485, z: .202141449, w: .70869875}
-      scale: {x: 1.00000012, y: 1.00000012, z: 1.00000072}
-      transformModified: 1
-    - name: L Finger01
-      position: {x: -.0399539955, y: -1.90734859e-08, z: -7.62939436e-08}
-      rotation: {x: -3.72528852e-08, y: -3.02493436e-06, z: -.0325148404, w: .999471307}
-      scale: {x: 1.00000036, y: 1, z: 1}
-      transformModified: 1
-    - name: L Finger02
-      position: {x: -.0382199101, y: 5.72204577e-08, z: 3.81469718e-08}
-      rotation: {x: 1.42698539e-07, y: 1.31629761e-07, z: .0958459079, w: .995396197}
-      scale: {x: .999999583, y: 1, z: 1.00000048}
-      transformModified: 1
+      parentName: L Forearm
+      position: {x: -0.23829155, y: -0.000000028610229, z: 0.00000015258789}
+      rotation: {x: -0.62574625, y: -0.027029302, z: 0.010277123, w: 0.77949053}
+      scale: {x: 1.0000004, y: 1.0000007, z: 0.9999998}
     - name: L Finger1
-      position: {x: -.0763415545, y: .00385940541, z: -.0192183498}
-      rotation: {x: .11055284, y: .0179399792, z: -.0455000922, w: .992666185}
-      scale: {x: 1.0000006, y: 1.00000036, z: 1.00000024}
-      transformModified: 1
+      parentName: L Hand
+      position: {x: -0.07642654, y: 0.004644928, z: -0.022684945}
+      rotation: {x: 0.110074565, y: 0.017337695, z: -0.06269297, w: 0.9917926}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000004}
     - name: L Finger11
-      position: {x: -.0367055498, y: 0, z: 0}
-      rotation: {x: -3.6554394e-07, y: 4.50759899e-07, z: -.0366047695, w: .999329805}
-      scale: {x: 1.00000048, y: 1.00000048, z: 1.00000012}
-      transformModified: 1
+      parentName: L Finger1
+      position: {x: -0.036705475, y: -0.000000076293944, z: -0.00000015258789}
+      rotation: {x: -0.00000026822087, y: -0.0000005066394, z: -0.03525941, w: 0.9993782}
+      scale: {x: 1.0000001, y: 1.0000006, z: 0.99999976}
     - name: L Finger12
-      position: {x: -.0199842826, y: -1.14440915e-07, z: -1.90734859e-08}
-      rotation: {x: -1.1255419e-07, y: 9.59422906e-08, z: -.0566926077, w: .998391688}
-      scale: {x: .999999702, y: .999999344, z: .999999523}
-      transformModified: 1
-    - name: L Finger2
-      position: {x: -.0797199979, y: -.00597343454, z: .00122276298}
-      rotation: {x: -.0369447023, y: .0274543855, z: -.0385601372, w: .998195648}
-      scale: {x: 1.00000083, y: 1.00000036, z: 1.00000036}
-      transformModified: 1
-    - name: L Finger21
-      position: {x: -.0405070484, y: 3.81469718e-08, z: -3.81469718e-08}
-      rotation: {x: 7.68340698e-08, y: -5.14089777e-07, z: -.0361566544, w: .999346137}
-      scale: {x: 1, y: 1.00000012, z: .999999821}
-      transformModified: 1
-    - name: L Finger22
-      position: {x: -.0230789948, y: 0, z: 9.53674295e-09}
-      rotation: {x: 1.5329887e-07, y: -4.38061051e-07, z: -.0784584582, w: .996917427}
-      scale: {x: 1, y: .999999762, z: 1.00000012}
-      transformModified: 1
-    - name: L Finger3
-      position: {x: -.0755793527, y: -.00276195724, z: .0187511444}
-      rotation: {x: -.143822908, y: .0834762529, z: .0405586734, w: .98524195}
-      scale: {x: 1.00000107, y: 1.0000006, z: 1.00000036}
-      transformModified: 1
-    - name: L Finger31
-      position: {x: -.033733774, y: 9.26549546e-06, z: 3.31550837e-06}
-      rotation: {x: -.000967755099, y: -.04029743, z: -.00350670796, w: .999181151}
-      scale: {x: 1.0000006, y: 1.00000012, z: 1.00000012}
-      transformModified: 1
-    - name: L Finger32
-      position: {x: -.0241059102, y: 0, z: 4.7683713e-08}
-      rotation: {x: 5.26626707e-08, y: -2.53781423e-08, z: -.0566926375, w: .998391688}
-      scale: {x: 1, y: .999999702, z: 1.00000012}
-      transformModified: 1
+      parentName: L Finger11
+      position: {x: -0.019984283, y: 0, z: -0.000000057220458}
+      rotation: {x: -0.00000024919578, y: 0.00000009623871, z: -0.05669252, w: 0.9983917}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000002}
     - name: L Finger4
-      position: {x: -.0704927817, y: .00243255612, z: .0368180834}
-      rotation: {x: -.0852557197, y: .0525756143, z: -.0246850252, w: .994664729}
-      scale: {x: 1.00000131, y: 1.00000048, z: 1.00000107}
-      transformModified: 1
+      parentName: L Hand
+      position: {x: -0.07022507, y: 0.0053022765, z: 0.035120096}
+      rotation: {x: -0.08791491, y: 0.042628452, z: -0.041018292, w: 0.99436986}
+      scale: {x: 1.0000005, y: 0.9999996, z: 1.0000006}
     - name: L Finger41
-      position: {x: -.0226088706, y: 0, z: 1.90734859e-08}
-      rotation: {x: 1.63912702e-07, y: 5.98840131e-07, z: -.0357128605, w: .999362111}
-      scale: {x: 1, y: .999999642, z: 1.00000012}
-      transformModified: 1
+      parentName: L Finger4
+      position: {x: -0.02260887, y: 0.000000076293944, z: -0.000000095367426}
+      rotation: {x: -0.00000068545324, y: 0.0000039041033, z: -0.035716165, w: 0.999362}
+      scale: {x: 1.0000005, y: 1.0000004, z: 1.0000004}
     - name: L Finger42
-      position: {x: -.0172238927, y: 0, z: 0}
-      rotation: {x: -2.16514692e-07, y: -1.22668368e-07, z: -.126199126, w: .992004931}
-      scale: {x: 1.00000012, y: 1.00000012, z: .999999881}
-      transformModified: 1
+      parentName: L Finger41
+      position: {x: -0.017224044, y: -0.000000114440915, z: -0.00000016212464}
+      rotation: {x: -0.0000006161211, y: -0.00000029715085, z: -0.12619919, w: 0.99200493}
+      scale: {x: 0.99999994, y: 0.99999964, z: 0.9999999}
+    - name: L Finger2
+      parentName: L Hand
+      position: {x: -0.07904823, y: -0.0018067932, z: -0.0027005004}
+      rotation: {x: -0.03795061, y: 0.022561617, z: -0.05811635, w: 0.9973331}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1}
+    - name: L Finger21
+      parentName: L Finger2
+      position: {x: -0.03866394, y: -0.00000015258789, z: 0}
+      rotation: {x: -0.0000004917383, y: 0.0000017769635, z: -0.036150254, w: 0.99934644}
+      scale: {x: 1.0000005, y: 0.99999994, z: 1.0000004}
+    - name: L Finger22
+      parentName: L Finger21
+      position: {x: -0.022028808, y: 0.000000038146972, z: -0.000000085830685}
+      rotation: {x: -0.00000024782722, y: -0.0000002644933, z: -0.07845868, w: 0.99691737}
+      scale: {x: 0.9999996, y: 0.99999964, z: 0.9999998}
+    - name: L Finger3
+      parentName: L Hand
+      position: {x: -0.07589844, y: -0.0012719727, z: 0.0145957945}
+      rotation: {x: -0.1461303, y: 0.12909727, z: -0.12186791, w: 0.97320503}
+      scale: {x: 1.0000007, y: 1, z: 1}
+    - name: L Finger31
+      parentName: L Finger3
+      position: {x: -0.033734664, y: 0, z: -0.000000009536743}
+      rotation: {x: -0.00000036730108, y: 0.00000015865501, z: -0.14349277, w: 0.9896514}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000004}
+    - name: L Finger32
+      parentName: L Finger31
+      position: {x: -0.02410591, y: 0.000000076293944, z: -0.000000076293944}
+      rotation: {x: 0.00000044867718, y: 0.00000013123653, z: -0.056692634, w: 0.9983917}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000001}
+    - name: L Finger0
+      parentName: L Hand
+      position: {x: -0.019933013, y: 0.018756637, z: -0.027770996}
+      rotation: {x: 0.6251276, y: -0.2851947, z: 0.20859244, w: 0.695966}
+      scale: {x: 0.9999998, y: 1.0000002, z: 0.9999997}
+    - name: L Finger01
+      parentName: L Finger0
+      position: {x: -0.039953843, y: -0.00000013828277, z: -0.000000114440915}
+      rotation: {x: -0.00000020861621, y: -0.0000026971095, z: -0.034763403, w: 0.99939555}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000002}
+    - name: L Finger02
+      parentName: L Finger01
+      position: {x: -0.025560303, y: 0.000000038146972, z: 0.000000076293944}
+      rotation: {x: -0.00000036658963, y: -0.000000012170424, z: 0.121869236, w: 0.9925462}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
     - name: L Weapon
-      position: {x: -.077230148, y: .0187615957, z: -.0306512341}
-      rotation: {x: .220926732, y: .975060165, z: -.0117434673, w: -.0176407602}
-      scale: {x: 1.00000095, y: 1.00000024, z: 1.00000119}
-      transformModified: 1
-    - name: Bowstring
-      position: {x: -.143874049, y: .148019448, z: -.00768257119}
-      rotation: {x: -.0195142291, y: .0384180769, z: .932479739, w: -.358642995}
-      scale: {x: 1.00000048, y: 1.00000024, z: 1.00000048}
-      transformModified: 1
-    - name: Gladius
-      position: {x: 0, y: 0, z: 0}
-      rotation: {x: .0258480106, y: .0883673057, z: -.0630190074, w: .993756354}
-      scale: {x: 1, y: 1.00000012, z: 1.00000072}
-      transformModified: 1
+      parentName: L Hand
+      position: {x: -0.07723007, y: 0.018761443, z: -0.030651221}
+      rotation: {x: 0.22092678, y: 0.97506016, z: -0.011743445, w: -0.017640784}
+      scale: {x: 1.0000007, y: 1.0000001, z: 1.0000011}
+    - name: Gladius2
+      parentName: L Weapon
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.025848022, y: 0.08836731, z: -0.063019, w: 0.99375635}
+      scale: {x: 1, y: 1.0000001, z: 1.0000006}
     - name: Shield01
-      position: {x: -.0102806855, y: .00228672032, z: -.00440222723}
-      rotation: {x: 3.48645663e-08, y: 1.75931703e-07, z: -3.67954755e-07, w: 1}
-      scale: {x: .868160129, y: .868160486, z: .868160725}
-      transformModified: 1
+      parentName: L Weapon
+      position: {x: -0.010280762, y: 0.0022867583, z: -0.004402208}
+      rotation: {x: 0.000000052451817, y: 0.00000018388673, z: -0.00000041863584, w: 1}
+      scale: {x: 0.9521547, y: 0.95215476, z: 0.9521551}
     - name: Shield02
-      position: {x: .00028869629, y: -.00310813892, z: -.000615549099}
-      rotation: {x: -3.92318782e-08, y: 1.89989791e-07, z: -3.50177231e-07, w: 1}
-      scale: {x: 1.00000012, y: 1.00000048, z: 1.00000072}
-      transformModified: 1
+      parentName: L Weapon
+      position: {x: 0.00028861998, y: -0.003108139, z: -0.00061553}
+      rotation: {x: -0.000000014551839, y: 0.00000019744037, z: -0.0000003576278, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000005}
     - name: Shield03
-      position: {x: -.00817077607, y: -.0193647761, z: .00315380096}
-      rotation: {x: .00142828852, y: .00181046978, z: -.025956098, w: .999660432}
-      scale: {x: 1.00000024, y: 1.00000036, z: 1.0000006}
-      transformModified: 1
+      parentName: L Weapon
+      position: {x: -0.008170776, y: -0.019364776, z: 0.0031538105}
+      rotation: {x: 0.0014282591, y: 0.0018104446, z: -0.02595613, w: 0.99966043}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000006}
+    - name: Shield05
+      parentName: L Weapon
+      position: {x: -0.019294357, y: 0.002209015, z: 0.0049634743}
+      rotation: {x: 0.03914317, y: 0.12542701, z: -0.19976501, w: 0.97099423}
+      scale: {x: 0.9999998, y: 0.9999997, z: 0.9999991}
+    - name: Bowstring
+      parentName: L Weapon
+      position: {x: -0.14387405, y: 0.14801945, z: -0.007682562}
+      rotation: {x: -0.019514212, y: 0.038418125, z: 0.9324797, w: -0.35864314}
+      scale: {x: 1.0000004, y: 1.0000001, z: 1.0000002}
     - name: Neck
-      position: {x: -.245123357, y: -.0210675895, z: -4.77254432e-08}
-      rotation: {x: -1.14317702e-08, y: 4.03885537e-07, z: -.113203473, w: .993571877}
-      scale: {x: .999999821, y: .99999994, z: .999999702}
-      transformModified: 1
+      parentName: Spine1
+      position: {x: -0.26768723, y: -0.0020020865, z: 0}
+      rotation: {x: 0.00000026150764, y: 0.00000018626342, z: -0.113203526, w: 0.9935718}
+      scale: {x: 1.0000002, y: 1.0000002, z: 0.99999994}
     - name: Head
-      position: {x: -.0784407035, y: 0, z: -3.30663164e-09}
-      rotation: {x: -1.68350134e-08, y: -1.40673194e-07, z: .0745063052, w: .997220516}
-      scale: {x: 1.00000012, y: 1, z: 1}
-      transformModified: 1
+      parentName: Neck
+      position: {x: -0.07844101, y: 0, z: -0.00000015258775}
+      rotation: {x: -0.0000001837475, y: -0.00000017010531, z: 0.07450628, w: 0.9972206}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
     - name: R Clavicle
-      position: {x: -.191685095, y: -.0199653152, z: -.0414174609}
-      rotation: {x: .707106769, y: .000281535729, z: .707106769, w: -.000281535729}
-      scale: {x: 1, y: .99999994, z: .999999642}
-      transformModified: 1
+      parentName: Spine1
+      position: {x: -0.19168502, y: -0.019965352, z: -0.041417412}
+      rotation: {x: 0.7070992, y: 0.0032845598, z: 0.7070992, w: -0.0032845598}
+      scale: {x: 1, y: 1.0000002, z: 1.0000002}
     - name: R UpperArm
-      position: {x: -.110470042, y: 4.7683713e-08, z: 3.05175774e-07}
-      rotation: {x: .0624620318, y: .0132438261, z: -.00643013464, w: .997938752}
-      scale: {x: 1.00000036, y: 1, z: 1.00000012}
-      transformModified: 1
+      parentName: R Clavicle
+      position: {x: -0.11047009, y: 0.000000009536743, z: 0}
+      rotation: {x: 0.060693637, y: 0.013351332, z: -0.006455636, w: 0.99804634}
+      scale: {x: 0.9999997, y: 0.9999999, z: 1.0000001}
     - name: R Forearm
-      position: {x: -.244181976, y: 5.24520871e-08, z: 0}
-      rotation: {x: -2.84263924e-09, y: -5.97824013e-08, z: .043044582, w: .999073207}
-      scale: {x: 1.00000024, y: 1, z: 1.00000024}
-      transformModified: 1
+      parentName: R UpperArm
+      position: {x: -0.2441819, y: 0.000000095367426, z: -0.00000015258789}
+      rotation: {x: 0.00000025890026, y: 0.000000011154567, z: 0.04304449, w: 0.9990732}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
     - name: R Hand
-      position: {x: -.238291398, y: -4.76837148e-09, z: 0}
-      rotation: {x: .62574631, y: .0270293355, z: .0102773057, w: .779490471}
-      scale: {x: 1.00000024, y: 1.00000012, z: 1.00000012}
-      transformModified: 1
-    - name: R Finger0
-      position: {x: -.00787933357, y: .0115425112, z: .0191378202}
-      rotation: {x: -.620426893, y: .268249571, z: .202140763, w: .708697259}
-      scale: {x: .999999881, y: .99999994, z: 1.00000048}
-      transformModified: 1
-    - name: R Finger01
-      position: {x: -.0399539955, y: 9.53674295e-09, z: 0}
-      rotation: {x: 2.98023171e-08, y: 1.17719162e-06, z: -.0325156413, w: .999471247}
-      scale: {x: 1, y: .99999994, z: .999999762}
-      transformModified: 1
-    - name: R Finger02
-      position: {x: -.0382197574, y: 3.81469718e-08, z: 0}
-      rotation: {x: -3.28313874e-08, y: -1.72510383e-07, z: .0958455205, w: .995396197}
-      scale: {x: .999999642, y: .999999762, z: 1}
-      transformModified: 1
-    - name: R Finger1
-      position: {x: -.0763415545, y: .0038592529, z: .0192183293}
-      rotation: {x: -.110552818, y: -.0179400034, z: -.0455007218, w: .992666066}
-      scale: {x: 1.00000024, y: .99999994, z: 1.00000024}
-      transformModified: 1
-    - name: R Finger11
-      position: {x: -.0367054753, y: 0, z: 0}
-      rotation: {x: 2.235174e-08, y: 2.57045002e-07, z: -.0366022252, w: .999329925}
-      scale: {x: 1.00000024, y: 1.00000012, z: .999999762}
-      transformModified: 1
-    - name: R Finger12
-      position: {x: -.0199842826, y: -3.81469718e-08, z: -1.90734859e-08}
-      rotation: {x: 1.25112351e-07, y: -2.60832223e-07, z: -.0566927344, w: .998391688}
-      scale: {x: .999999881, y: .999999821, z: .999999642}
-      transformModified: 1
-    - name: R Finger2
-      position: {x: -.0797198489, y: -.00597351044, z: -.00122280116}
-      rotation: {x: .0369446129, y: -.0274543371, z: -.0385597646, w: .998195648}
-      scale: {x: 1.00000083, y: .99999994, z: 1.00000024}
-      transformModified: 1
-    - name: R Finger21
-      position: {x: -.0405072793, y: 3.81469718e-08, z: 9.53674295e-09}
-      rotation: {x: 2.92435175e-07, y: 1.41560974e-07, z: -.0361560434, w: .999346197}
-      scale: {x: 1.00000048, y: .999999583, z: 1}
-      transformModified: 1
-    - name: R Finger22
-      position: {x: -.0230788421, y: -1.14440915e-07, z: 0}
-      rotation: {x: -1.55120929e-07, y: 2.96205741e-07, z: -.0784585774, w: .996917427}
-      scale: {x: 1, y: 1, z: 1.00000036}
-      transformModified: 1
-    - name: R Finger3
-      position: {x: -.0755811259, y: -.00277282717, z: -.0187510867}
-      rotation: {x: .148481876, y: -.0445866287, z: -.0271002613, w: .987537742}
-      scale: {x: 1.00000095, y: 1.00000036, z: 1.00000048}
-      transformModified: 1
-    - name: R Finger31
-      position: {x: -.0337346643, y: 0, z: 2.86102289e-08}
-      rotation: {x: -7.4505806e-08, y: 1.47521496e-06, z: -.0363776684, w: .99933821}
-      scale: {x: 1.00000012, y: .99999994, z: .999999881}
-      transformModified: 1
-    - name: R Finger32
-      position: {x: -.0241058338, y: 0, z: -6.67572024e-08}
-      rotation: {x: -8.84155824e-08, y: -6.2142675e-08, z: -.0566926599, w: .998391688}
-      scale: {x: .999999702, y: 1, z: .999999881}
-      transformModified: 1
-    - name: R Finger4
-      position: {x: -.0704924762, y: .00243240362, z: -.036818102}
-      rotation: {x: .0852557942, y: -.0525757819, z: -.0246847179, w: .994664729}
-      scale: {x: 1.00000083, y: 1, z: 1.00000095}
-      transformModified: 1
-    - name: R Finger41
-      position: {x: -.0226090234, y: 0, z: 0}
-      rotation: {x: 5.21540464e-08, y: 1.11572399e-06, z: -.0357100889, w: .99936223}
-      scale: {x: 1.00000048, y: .99999994, z: .999999762}
-      transformModified: 1
-    - name: R Finger42
-      position: {x: -.01722412, y: 0, z: -3.81469718e-08}
-      rotation: {x: -3.27354037e-08, y: 2.44504548e-07, z: -.126199126, w: .992004931}
-      scale: {x: 1.00000012, y: .999999881, z: 1.00000024}
-      transformModified: 1
+      parentName: R Forearm
+      position: {x: -0.23829131, y: -0.00000013589859, z: 0.00000022888183}
+      rotation: {x: 0.6257462, y: 0.027029322, z: 0.010277124, w: 0.77949053}
+      scale: {x: 1, y: 0.9999999, z: 0.9999998}
     - name: R Weapon
-      position: {x: -.082472913, y: .0281121824, z: .0304044522}
-      rotation: {x: -.0255709961, y: -.108538106, z: -.0139522916, w: .993665457}
-      scale: {x: .999999464, y: .999999404, z: 1.00000036}
-      transformModified: 1
+      parentName: R Hand
+      position: {x: -0.08247291, y: 0.028112182, z: 0.030404434}
+      rotation: {x: -0.025571005, y: -0.10853813, z: -0.013952353, w: 0.99366546}
+      scale: {x: 0.99999946, y: 0.9999994, z: 1.0000005}
+    - name: Gladius
+      parentName: R Weapon
+      position: {x: 0.0052913283, y: -0.0015016937, z: 0.0013630675}
+      rotation: {x: -0.059406105, y: -0.10178721, z: 0.0006437514, w: 0.99303067}
+      scale: {x: 1.3483005, y: 1.3482994, z: 1.3482999}
     - name: Arrow
-      position: {x: .0590034835, y: -.00999183673, z: -.000691566442}
-      rotation: {x: -.102958731, y: -.0434513465, z: -.153326318, w: .981836319}
-      scale: {x: 1.00000048, y: .999999404, z: .999999702}
-      transformModified: 1
+      parentName: R Weapon
+      position: {x: 0.059003446, y: -0.009991837, z: -0.0006916046}
+      rotation: {x: -0.102958724, y: -0.043451328, z: -0.15332632, w: 0.9818363}
+      scale: {x: 1.0000006, y: 0.99999964, z: 0.99999964}
     - name: Broadsword
-      position: {x: -.00452548964, y: -.00516525237, z: .000397739408}
-      rotation: {x: -.0651132464, y: -.059936367, z: .0141034639, w: .995976388}
-      scale: {x: 1.00000024, y: .999999523, z: .999999702}
-      transformModified: 1
+      parentName: R Weapon
+      position: {x: -0.0045254896, y: -0.0051652524, z: 0.0003977394}
+      rotation: {x: -0.065113224, y: -0.05993637, z: 0.014103479, w: 0.9959764}
+      scale: {x: 1.0000004, y: 0.9999995, z: 0.9999997}
     - name: Broadsword02
-      position: {x: .0195281599, y: -.00702156033, z: -.00656085974}
-      rotation: {x: -.0589737669, y: -.0812807307, z: .00290227635, w: .994940758}
-      scale: {x: 1.00000036, y: .999999523, z: .999999821}
-      transformModified: 1
-    - name: Gladius02
-      position: {x: .00529129012, y: -.00150169374, z: .00136306754}
-      rotation: {x: -.0594061166, y: -.10178718, z: .000643750536, w: .993030667}
-      scale: {x: 1.00000036, y: .999999583, z: .999999821}
-      transformModified: 1
+      parentName: R Weapon
+      position: {x: 0.019528273, y: -0.0070215603, z: -0.0065608975}
+      rotation: {x: -0.058973763, y: -0.081280716, z: 0.0029023085, w: 0.9949408}
+      scale: {x: 1.0000004, y: 0.9999997, z: 0.99999976}
     - name: Hammer
-      position: {x: .0169987101, y: -.00748146046, z: -.0105344774}
-      rotation: {x: -.0244197063, y: -.0859756544, z: .015201279, w: .995881915}
-      scale: {x: 1.00000036, y: .999999583, z: .999999762}
-      transformModified: 1
+      parentName: R Weapon
+      position: {x: 0.01699875, y: -0.0074814605, z: -0.010534477}
+      rotation: {x: -0.024419699, y: -0.085975595, z: 0.015201251, w: 0.9958819}
+      scale: {x: 1.0000004, y: 0.9999996, z: 0.9999998}
     - name: Longsword
-      position: {x: .0165291969, y: -.00437843334, z: .00255540852}
-      rotation: {x: -.039024435, y: -.017465042, z: .00212718267, w: .99908334}
-      scale: {x: 1.00000048, y: .999999523, z: .999999821}
-      transformModified: 1
+      parentName: R Weapon
+      position: {x: 0.016529236, y: -0.0043785092, z: 0.0025553894}
+      rotation: {x: -0.039024413, y: -0.017465053, z: 0.0021272274, w: 0.9990834}
+      scale: {x: 1.0000005, y: 0.9999996, z: 0.99999976}
     - name: Spear
-      position: {x: .0280301273, y: -.00597816473, z: -.0395400785}
-      rotation: {x: -.0339067206, y: -.051118724, z: -.00557053648, w: .998101294}
-      scale: {x: 1.00000036, y: .999999523, z: .999999881}
-      transformModified: 1
-    armTwist: .5
-    foreArmTwist: .5
-    upperLegTwist: .5
-    legTwist: .5
-    armStretch: .0500000007
-    legStretch: .0500000007
+      parentName: R Weapon
+      position: {x: 0.028030166, y: -0.0059781647, z: -0.0395401}
+      rotation: {x: -0.03390672, y: -0.05111873, z: -0.005570566, w: 0.9981013}
+      scale: {x: 1.0000005, y: 0.9999996, z: 0.9999999}
+    - name: R Finger1
+      parentName: R Hand
+      position: {x: -0.07642669, y: 0.004644699, z: 0.022684941}
+      rotation: {x: -0.11007479, y: -0.017335631, z: -0.06268754, w: 0.991793}
+      scale: {x: 1.0000004, y: 1.0000006, z: 1.0000004}
+    - name: R Finger11
+      parentName: R Finger1
+      position: {x: -0.03670555, y: -0.000000076293944, z: 0.00000015258789}
+      rotation: {x: 0.00000032782552, y: 0.0000034533437, z: -0.035260513, w: 0.9993782}
+      scale: {x: 0.9999999, y: 1.0000002, z: 0.9999999}
+    - name: R Finger12
+      parentName: R Finger11
+      position: {x: -0.01998413, y: 0.000000038146972, z: -0.000000076293944}
+      rotation: {x: -0.0000002851189, y: 0.00000003857781, z: -0.056692243, w: 0.99839175}
+      scale: {x: 1.0000004, y: 0.9999999, z: 0.9999998}
+    - name: R Finger4
+      parentName: R Hand
+      position: {x: -0.07022552, y: 0.0053021237, z: -0.035119925}
+      rotation: {x: 0.087914206, y: -0.042626362, z: -0.04101783, w: 0.99437}
+      scale: {x: 1.0000012, y: 1.0000004, z: 1.000001}
+    - name: R Finger41
+      parentName: R Finger4
+      position: {x: -0.022608718, y: 0, z: -0.000000009536743}
+      rotation: {x: 0.00000008940696, y: -0.000000014901159, z: -0.03570454, w: 0.9993624}
+      scale: {x: 1.0000001, y: 0.9999996, z: 0.99999964}
+    - name: R Finger42
+      parentName: R Finger41
+      position: {x: -0.017223893, y: 0.00000015258789, z: 0}
+      rotation: {x: -0.00000014311908, y: 0.00000005576024, z: -0.12619929, w: 0.99200493}
+      scale: {x: 1, y: 0.99999917, z: 1}
+    - name: R Finger2
+      parentName: R Hand
+      position: {x: -0.079048306, y: -0.0018071746, z: 0.00270051}
+      rotation: {x: 0.03795077, y: -0.022560691, z: -0.058112483, w: 0.99733335}
+      scale: {x: 1.0000006, y: 1.0000006, z: 1.0000002}
+    - name: R Finger21
+      parentName: R Finger2
+      position: {x: -0.038664244, y: 0.000000076293944, z: 0.000000076293944}
+      rotation: {x: -0.00000006705518, y: -0.0000014416864, z: -0.03615865, w: 0.9993461}
+      scale: {x: 0.9999999, y: 0.9999995, z: 0.99999976}
+    - name: R Finger22
+      parentName: R Finger21
+      position: {x: -0.022028808, y: 0.000000076293944, z: 0.000000076293944}
+      rotation: {x: 0.00000007204063, y: 0.00000014380264, z: -0.078458786, w: 0.99691737}
+      scale: {x: 1.0000002, y: 1, z: 1}
+    - name: R Finger3
+      parentName: R Hand
+      position: {x: -0.07589859, y: -0.0012721252, z: -0.014595785}
+      rotation: {x: 0.14893956, y: -0.03926891, z: -0.04246187, w: 0.98715353}
+      scale: {x: 1.000001, y: 1.0000008, z: 1.0000006}
+    - name: R Finger31
+      parentName: R Finger3
+      position: {x: -0.03373489, y: 0.000000076293944, z: 0.0000000667572}
+      rotation: {x: -0.00000070035435, y: 0.000004462896, z: -0.036381792, w: 0.999338}
+      scale: {x: 1.0000002, y: 0.99999964, z: 1}
+    - name: R Finger32
+      parentName: R Finger31
+      position: {x: -0.024105834, y: -0.000000038146972, z: -0.00000029563904}
+      rotation: {x: 0.00000038655756, y: -0.0000001413516, z: -0.056692656, w: 0.9983917}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: R Finger0
+      parentName: R Hand
+      position: {x: -0.019933242, y: 0.018756408, z: 0.027771076}
+      rotation: {x: -0.6251295, y: 0.2851973, z: 0.20859365, w: 0.69596285}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000005}
+    - name: R Finger01
+      parentName: R Finger0
+      position: {x: -0.039953917, y: -0.000000023841856, z: -0.000000076293944}
+      rotation: {x: -0.000000029802315, y: -0.000002652406, z: -0.034765758, w: 0.9993955}
+      scale: {x: 0.99999976, y: 1.0000001, z: 1.0000002}
+    - name: R Finger02
+      parentName: R Finger01
+      position: {x: -0.025560074, y: 0, z: 0.000000114440915}
+      rotation: {x: -0.000000054639035, y: -0.000000039549892, z: 0.121869065, w: 0.9925462}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.9999998}
+    - name: L Thigh
+      parentName: Hips
+      position: {x: 0.000000076293944, y: 0.00000015974044, z: 0.084977135}
+      rotation: {x: 0.04991507, y: 0.9925484, z: 0.050080225, w: 0.099237524}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: L Calf
+      parentName: L Thigh
+      position: {x: -0.42230064, y: 0.000000038146972, z: -0.000000114440915}
+      rotation: {x: -0.00000003576738, y: -0.00000025931666, z: -0.049544998, w: 0.9987719}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.99999994}
+    - name: L Foot
+      parentName: L Calf
+      position: {x: -0.50189096, y: 0.000000019967555, z: 0.000000114440915}
+      rotation: {x: -0.00697059, y: 0.101494044, z: 0.004639701, w: 0.9948009}
+      scale: {x: 0.9999996, y: 0.99999994, z: 1}
+    - name: L Toe0
+      parentName: L Foot
+      position: {x: -0.086653106, y: 0.12841834, z: -0.000000019073486}
+      rotation: {x: 0.00000010874049, y: -0.00000004025211, z: -0.70710695, w: 0.70710665}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: R Thigh
+      parentName: Hips
+      position: {x: -0.000000076293944, y: -0.00000007152557, z: -0.08497708}
+      rotation: {x: 0.049915396, y: 0.9925482, z: -0.05008142, w: -0.09923881}
+      scale: {x: 0.99999976, y: 1.0000004, z: 0.99999994}
+    - name: R Calf
+      parentName: R Thigh
+      position: {x: -0.4223007, y: 0.00000019073485, z: -0.00000015258789}
+      rotation: {x: 0.00000040528187, y: -0.000000057403117, z: -0.04954508, w: 0.9987719}
+      scale: {x: 1.0000002, y: 1.0000001, z: 0.99999994}
+    - name: R Foot
+      parentName: R Calf
+      position: {x: -0.501891, y: 0.000000011622905, z: -0.000000019073486}
+      rotation: {x: 0.006970632, y: -0.10149418, z: 0.0046397476, w: 0.9948009}
+      scale: {x: 1.0000002, y: 1, z: 0.9999999}
+    - name: R Toe0
+      parentName: R Foot
+      position: {x: -0.08665317, y: 0.12841833, z: -0.000000038146972}
+      rotation: {x: -0.00000019222203, y: -0.00000026085712, z: -0.7071068, w: 0.7071068}
+      scale: {x: 0.99999946, y: 1.0000002, z: 0.9999999}
+    - name: Origin
+      parentName: Athena (Rigged)(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bow
+      parentName: Athena (Rigged)(Clone)
+      position: {x: -0.37874076, y: 0.93349284, z: -0.11034027}
+      rotation: {x: 0.165356, y: -0.014054941, z: -0.62950635, w: 0.7590663}
+      scale: {x: 1.0000006, y: 0.9999998, z: 1.0000004}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
     feetSpacing: 0
+    globalScale: 1
     rootMotionBoneName: 
-  lastHumanDescriptionAvatarSource: {instanceID: 0}
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 757ca43eb3e241e4d9a2dc6e626efba1, type: 3}
+  autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 2
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 92811
-  packageName: Beauty and the Brutes (Character Edition)
-  packageVersion: 2.0
-  assetPath: Assets/AllStarCharacterLibrary/Characters/Athena/Athena.FBX
-  uploadId: 220426

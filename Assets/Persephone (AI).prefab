@@ -3097,25 +3097,40 @@ MonoBehaviour:
   knockOutState: {fileID: 2476204522158361718}
   opponentTarget: {fileID: 8392372113366311563, guid: 02025b27f47027e44a1f2df8fe47d399, type: 3}
   character: {fileID: 204428084643924880}
-  enableIntelligence: 0
+  enableIntelligence: 1
   perceptionInterval: 0.1
   attackRange: 3
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  eyeHeight: 1
+  requireLineOfSight: 1
+  lineOfSightTimeout: 2
+  requireHitCheck: 1
+  attackRadius: 0.35
+  preFightCheck: 1
+  preFightMaxWait: 3
+  groundCheckDistance: 0.3
+  lungeClearance: 0.3
   baseAggression: 0.7
   personalityVariance: 0.15
   blockSkill: 0.7
   reactionTime: {x: 0.08, y: 0.25}
   adaptRate: 0.5
   opponentMemoryWindow: 10
-  brainDrivenCombat: 0
+  brainDrivenCombat: 1
   decisionCooldown: 0.3
   maxAttackDeferral: 1.5
   minAttackInterval: 1.25
-  lungeEnabled: 0
+  lungeEnabled: 1
   lungeMinDistance: 1.7
   lungeStopDistance: 1.2
   lungeSpeed: 11
   lungeDuration: 0.16
-  kineticMovement: 0
+  kineticMovement: 1
   strafeSpeedMultiplier: 0.6
   strafeMinDistance: 1.3
   strafeMaxDistance: 2.7
@@ -3123,7 +3138,7 @@ MonoBehaviour:
   spacingCorrection: 1.2
   aggressiveSpacing: 1.6
   defensiveSpacing: 3.2
-  enableBlocking: 0
+  enableBlocking: 1
   blockRange: 3
   blockMinHold: 0.25
   blockMaxHold: 1
@@ -3141,7 +3156,7 @@ MonoBehaviour:
   maxAttackStateTime: 4
   stuckCheckTime: 2.5
   stuckMinProgress: 0.4
-  autoKnockOutOnDeath: 0
+  autoKnockOutOnDeath: 1
 --- !u!114 &393522489618272937
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3173,15 +3188,6 @@ MonoBehaviour:
   showUIPanelDelay: 1
   sceneResetDelay: 3
   isFighter1: 0
-  settleOnGround: 0
-  groundLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  groundRayOriginOffset: 0.1
-  groundCheckDistance: 0.15
-  settleSpeed: 0.1
-  settleTime: 0.15
-  maxSettleWait: 3
 --- !u!114 &7078479929635768576
 MonoBehaviour:
   m_ObjectHideFlags: 0

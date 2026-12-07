@@ -82,7 +82,7 @@ public class PlayerController : BaseCharacter
             Debug.Log($"MATCH OVER: AI Wins the Match! ({MatchData.Fighter2Wins} - {MatchData.Fighter1Wins})");
             // Reset scores if player restarts match or returns to main menu
             MatchData.ResetMatch();
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            SceneManager.LoadScene("MainMenuScene");
         }
         else
         {
